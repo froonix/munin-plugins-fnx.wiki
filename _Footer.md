@@ -1,0 +1,1 @@
+[munin-plugins-fnx](https://github.com/froonix/munin-plugins-fnx/wiki) wiki
