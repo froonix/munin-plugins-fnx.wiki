@@ -1,5 +1,5 @@
 ### adsl_vigor120
-* […]
+![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/adsl_stats.png)
 
 ### load
 ![](https://raw.githubusercontent.com/killerbees19/github-playground/master/examples/munin/graphs/load.png)
