@@ -12,7 +12,7 @@ cd "munin-plugins-fnx"
 #git checkout "foobar"
 
 # Build fake tarball for source format quilt...
-tar cfva ../munin-plugins-fnx_0.0.3.orig.tar.xz ./ --exclude=.git
+tar cfva ../munin-plugins-fnx_0.0.5.orig.tar.xz ./ --exclude=.git
 
 # Build the package, but don't sign it!
 debuild -us -uc
@@ -22,10 +22,10 @@ debuild -us -uc
 ```bash
 sudo apt install build-essential devscripts
 
-wget "https://github.com/froonix/munin-plugins-fnx/archive/release-0.0.3-1.tar.gz"
-mv "release-0.0.3-1.tar.gz" "munin-plugins-fnx_0.0.3.orig.tar.gz"
-tar xfv "munin-plugins-fnx_0.0.3.orig.tar.gz"
-cd "munin-plugins-fnx-release-0.0.3-1"
+wget "https://github.com/froonix/munin-plugins-fnx/archive/release-0.0.5-1.tar.gz"
+mv "release-0.0.5-1.tar.gz" "munin-plugins-fnx_0.0.5.orig.tar.gz"
+tar xfv "munin-plugins-fnx_0.0.5.orig.tar.gz"
+cd "munin-plugins-fnx-release-0.0.5-1"
 
 # Build the package, but don't sign it!
 debuild -us -uc
